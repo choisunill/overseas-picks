@@ -177,7 +177,7 @@
    "n": 8,
    "hits": {
     "야시노미": 0,
-    "큐큣토 핸드마일드": 0,
+    "큐큐토 핸드마일드": 0,
     "프로쉬": 3,
     "우타마로 키친": 0,
     "프릴": 3,
@@ -187,7 +187,7 @@
    },
    "local": {
     "야시노미": "",
-    "큐큣토 핸드마일드": "",
+    "큐큐토 핸드마일드": "",
     "프로쉬": "프로쉬",
     "우타마로 키친": "",
     "프릴": "프릴 시크릿 오브 베이킹소다",
@@ -225,7 +225,7 @@
    "n": 5,
    "hits": {
     "야시노미": 5,
-    "큐큣토 핸드마일드": 4,
+    "큐큐토 핸드마일드": 4,
     "프로쉬": 4,
     "우타마로 키친": 2,
     "프릴": 0,
@@ -235,7 +235,7 @@
    },
    "local": {
     "야시노미": "ヤシノミ洗剤",
-    "큐큣토 핸드마일드": "キュキュット ハンドマイルド",
+    "큐큐토 핸드마일드": "キュキュット ハンドマイルド",
     "프로쉬": "フロッシュ",
     "우타마로 키친": "ウタマロキッチン",
     "프릴": "",
@@ -2850,6 +2850,714 @@
     ],
     [
      "timeout.com",
+     1
+    ]
+   ]
+  }
+ },
+ "gummy": {
+  "ja": {
+   "text": "おいしいグミは？",
+   "slug": "gummy-candies-ja",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "가주 구미": 6,
+    "터프 구미": 6,
+    "퓨레 구미": 4,
+    "고로로": 4,
+    "페투치네 구미": 3,
+    "하리보 골드베렌": 1,
+    "알바니즈 곰 젤리": 0,
+    "너즈 구미 클러스터": 0,
+    "트롤리 사워 크롤러": 0,
+    "사워패치키즈": 0
+   },
+   "local": {
+    "가주 구미": "果汁グミ",
+    "터프 구미": "タフグミ",
+    "퓨레 구미": "ピュレグミ",
+    "고로로": "コロロ",
+    "페투치네 구미": "フェットチーネグミ",
+    "하리보 골드베렌": "ハリボー ゴールドベア",
+    "알바니즈 곰 젤리": "",
+    "너즈 구미 클러스터": "",
+    "트롤리 사워 크롤러": "",
+    "사워패치키즈": ""
+   },
+   "read": [
+    [
+     "kakakumag.com",
+     4
+    ],
+    [
+     "okashi-to-watashi.jp",
+     3
+    ],
+    [
+     "my-best.com",
+     3
+    ],
+    [
+     "delicious-life.jp",
+     2
+    ],
+    [
+     "mognavi.jp",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best gummy candies?",
+   "slug": "gummy-candies",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "가주 구미": 0,
+    "터프 구미": 0,
+    "퓨레 구미": 0,
+    "고로로": 0,
+    "페투치네 구미": 0,
+    "하리보 골드베렌": 6,
+    "알바니즈 곰 젤리": 6,
+    "너즈 구미 클러스터": 5,
+    "트롤리 사워 크롤러": 4,
+    "사워패치키즈": 4
+   },
+   "local": {
+    "가주 구미": "",
+    "터프 구미": "",
+    "퓨레 구미": "",
+    "고로로": "",
+    "페투치네 구미": "",
+    "하리보 골드베렌": "Haribo Goldbears",
+    "알바니즈 곰 젤리": "Albanese Gummi Bears",
+    "너즈 구미 클러스터": "Nerds Gummy Clusters",
+    "트롤리 사워 크롤러": "Trolli Sour Brite Crawlers",
+    "사워패치키즈": "Sour Patch Kids"
+   },
+   "read": [
+    [
+     "tastingtable.com",
+     4
+    ],
+    [
+     "sporked.com",
+     3
+    ],
+    [
+     "youtube.com",
+     2
+    ],
+    [
+     "snackrackcity.com",
+     2
+    ],
+    [
+     "albanesecandy.com",
+     2
+    ]
+   ]
+  }
+ },
+ "matcha": {
+  "en": {
+   "text": "What are the best matcha brands?",
+   "slug": "matcha-brands",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "잇포도": 5,
+    "마루큐 고야마엔": 5,
+    "케틀": 5,
+    "나오키 말차": 4,
+    "제이드 리프": 5,
+    "엔차": 4
+   },
+   "local": {
+    "잇포도": "Ippodo",
+    "마루큐 고야마엔": "Marukyu Koyamaen",
+    "케틀": "Kettl",
+    "나오키 말차": "Naoki Matcha",
+    "제이드 리프": "Jade Leaf",
+    "엔차": "Encha"
+   },
+   "read": [
+    [
+     "thekitchn.com",
+     3
+    ],
+    [
+     "best-matcha.com",
+     3
+    ],
+    [
+     "bonappetit.com",
+     3
+    ],
+    [
+     "tasteoftea.com",
+     2
+    ],
+    [
+     "tastingtable.com",
+     2
+    ]
+   ]
+  }
+ },
+ "spice": {
+  "en": {
+   "text": "What are the best spice and seasoning brands?",
+   "slug": "spice-seasoning-brands",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "벌랩 앤 배럴": 6,
+    "펜지스": 5,
+    "심플리 오가닉": 5,
+    "스파이스왈라": 4,
+    "스파이시올로지": 4
+   },
+   "local": {
+    "벌랩 앤 배럴": "Burlap & Barrel",
+    "펜지스": "Penzeys",
+    "심플리 오가닉": "Simply Organic",
+    "스파이스왈라": "Spicewalla",
+    "스파이시올로지": "Spiceology"
+   },
+   "read": [
+    [
+     "thekitchn.com",
+     4
+    ],
+    [
+     "yahoo.com",
+     2
+    ],
+    [
+     "google.com",
+     2
+    ],
+    [
+     "lemon8-app.com",
+     2
+    ],
+    [
+     "pendium.ai",
+     1
+    ]
+   ]
+  }
+ },
+ "cast-iron": {
+  "en": {
+   "text": "What are the best cast iron skillets?",
+   "slug": "cast-iron-skillets",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "롯지": 6,
+    "스미시": 4,
+    "르크루제": 5,
+    "필드 컴퍼니": 5,
+    "랭커스터": 3
+   },
+   "local": {
+    "롯지": "Lodge",
+    "스미시": "Smithey",
+    "르크루제": "Le Creuset",
+    "필드 컴퍼니": "Field Company",
+    "랭커스터": "Lancaster"
+   },
+   "read": [
+    [
+     "forbes.com",
+     3
+    ],
+    [
+     "seriouseats.com",
+     3
+    ],
+    [
+     "youtube.com",
+     2
+    ],
+    [
+     "americastestkitchen.com",
+     2
+    ],
+    [
+     "bonappetit.com",
+     2
+    ]
+   ]
+  }
+ },
+ "candle": {
+  "en": {
+   "text": "What are the best candle brands?",
+   "slug": "candle-brands",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "딥티크": 6,
+    "트루동": 6,
+    "양키 캔들": 5,
+    "배스 앤 바디웍스": 5,
+    "볼루스파": 4,
+    "P.F. 캔들": 4,
+    "보이 스멜스": 4
+   },
+   "local": {
+    "딥티크": "Diptyque",
+    "트루동": "Trudon",
+    "양키 캔들": "Yankee Candle",
+    "배스 앤 바디웍스": "Bath & Body Works",
+    "볼루스파": "Voluspa",
+    "P.F. 캔들": "P.F. Candle Co.",
+    "보이 스멜스": "Boy Smells"
+   },
+   "read": [
+    [
+     "candledelirium.com",
+     3
+    ],
+    [
+     "ringly.io",
+     2
+    ],
+    [
+     "strongestcandles.com",
+     2
+    ],
+    [
+     "luxurycandlesbrands.com",
+     2
+    ],
+    [
+     "candlescompanies.com",
+     2
+    ]
+   ]
+  }
+ },
+ "parasol": {
+  "ja": {
+   "text": "おすすめの日傘・折りたたみ傘のブランドは？",
+   "slug": "fashion-accessories-best-parasols-umbrellas",
+   "week": "2026-11-29",
+   "n": 5,
+   "hits": {
+    "Wpc.": 5,
+    "UVO": 5,
+    "산바리아100": 4,
+    "몽벨": 3,
+    "아시야 로사블랑": 2
+   },
+   "local": {
+    "Wpc.": "Wpc.",
+    "UVO": "UVO",
+    "산바리아100": "サンバリア100",
+    "몽벨": "モンベル",
+    "아시야 로사블랑": "芦屋ロサブラン"
+   },
+   "read": [
+    [
+     "360life.shinyusha.co.jp",
+     2
+    ],
+    [
+     "my-best.com",
+     2
+    ],
+    [
+     "shop.moonbat.co.jp",
+     2
+    ],
+    [
+     "lipscosme.com",
+     1
+    ],
+    [
+     "lee.hpplus.jp",
+     1
+    ]
+   ]
+  }
+ },
+ "planner": {
+  "ko": {
+   "text": "가장 좋은 노트와 다이어리는?",
+   "slug": "notebooks-planners-ko",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "호보니치 수첩": 4,
+    "지분 수첩": 0,
+    "미도리 MD 노트": 6,
+    "놀티": 0,
+    "로이텀1917": 5,
+    "몰스킨": 5,
+    "트래블러스 노트": 0
+   },
+   "local": {
+    "호보니치 수첩": "Hobonichi Techo",
+    "지분 수첩": "",
+    "미도리 MD 노트": "미도리 MD 노트",
+    "놀티": "",
+    "로이텀1917": "Leuchtturm1917",
+    "몰스킨": "Moleskine",
+    "트래블러스 노트": ""
+   },
+   "read": [
+    [
+     "blog.naver.com",
+     3
+    ],
+    [
+     "newneek.co",
+     1
+    ],
+    [
+     "sisajournal-e.com",
+     1
+    ],
+    [
+     "whoismcafee.com",
+     1
+    ],
+    [
+     "expirel.com",
+     1
+    ]
+   ]
+  },
+  "ja": {
+   "text": "おすすめのノート・手帳は？",
+   "slug": "notebooks-planners-ja",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "호보니치 수첩": 6,
+    "지분 수첩": 3,
+    "미도리 MD 노트": 5,
+    "놀티": 5,
+    "로이텀1917": 1,
+    "몰스킨": 1,
+    "트래블러스 노트": 0
+   },
+   "local": {
+    "호보니치 수첩": "ほぼ日手帳",
+    "지분 수첩": "ジブン手帳",
+    "미도리 MD 노트": "MDノート",
+    "놀티": "NOLTY",
+    "로이텀1917": "ロイヒトトゥルム ノートブック",
+    "몰스킨": "モレスキン クラシックノートブック",
+    "트래블러스 노트": ""
+   },
+   "read": [
+    [
+     "1101.com",
+     4
+    ],
+    [
+     "my-best.com",
+     3
+    ],
+    [
+     "enomotoblog.link",
+     1
+    ],
+    [
+     "ikeoji-pro.com",
+     1
+    ],
+    [
+     "inzak.jp",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best notebooks and planners?",
+   "slug": "notebooks-planners",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "호보니치 수첩": 3,
+    "지분 수첩": 0,
+    "미도리 MD 노트": 4,
+    "놀티": 0,
+    "로이텀1917": 5,
+    "몰스킨": 4,
+    "트래블러스 노트": 3
+   },
+   "local": {
+    "호보니치 수첩": "Hobonichi Techo",
+    "지분 수첩": "",
+    "미도리 MD 노트": "Midori MD Notebook",
+    "놀티": "",
+    "로이텀1917": "Leuchtturm1917",
+    "몰스킨": "Moleskine",
+    "트래블러스 노트": "Traveler’s Notebook"
+   },
+   "read": [
+    [
+     "forbes.com",
+     3
+    ],
+    [
+     "wired.com",
+     2
+    ],
+    [
+     "nytimes.com",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ],
+    [
+     "deskrated.com",
+     1
+    ]
+   ]
+  }
+ },
+ "pimple-patch": {
+  "en": {
+   "text": "What are the best pimple patches?",
+   "slug": "pimple-patches",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "마이티 패치": 6,
+    "코스알엑스": 4,
+    "피스 아웃": 4,
+    "라엘": 4,
+    "스타페이스": 3,
+    "짓스티카": 3
+   },
+   "local": {
+    "마이티 패치": "Mighty Patch",
+    "코스알엑스": "COSRX Acne Pimple Master Patch",
+    "피스 아웃": "Peace Out Dots",
+    "라엘": "Rael Miracle Patch",
+    "스타페이스": "Starface Hydro-Stars",
+    "짓스티카": "ZitSticka Killa Kit"
+   },
+   "read": [
+    [
+     "fortune.com",
+     3
+    ],
+    [
+     "nbcnews.com",
+     3
+    ],
+    [
+     "dermnotebook.com",
+     2
+    ],
+    [
+     "beautywonks.com",
+     2
+    ],
+    [
+     "resident.com",
+     2
+    ]
+   ]
+  }
+ },
+ "onsen": {
+  "ja": {
+   "text": "一度は行きたい全国の有名な温泉地は？",
+   "slug": "bathhouses-best-onsen-towns",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "구사쓰 온천": 6,
+    "벳푸 온천": 6,
+    "도고 온천": 5,
+    "노보리베쓰 온천": 5,
+    "하코네 온천": 5,
+    "게로 온천": 5,
+    "아리마 온천": 5,
+    "긴잔 온천": 4
+   },
+   "local": {
+    "구사쓰 온천": "草津温泉",
+    "벳푸 온천": "別府温泉",
+    "도고 온천": "道後温泉",
+    "노보리베쓰 온천": "登別温泉",
+    "하코네 온천": "箱根温泉",
+    "게로 온천": "下呂温泉",
+    "아리마 온천": "有馬温泉",
+    "긴잔 온천": "銀山温泉"
+   },
+   "read": [
+    [
+     "jalan.net",
+     2
+    ],
+    [
+     "travel.rakuten.co.jp",
+     2
+    ],
+    [
+     "skyscanner.jp",
+     1
+    ],
+    [
+     "jtb.co.jp",
+     1
+    ],
+    [
+     "note.com",
+     1
+    ]
+   ]
+  }
+ },
+ "castle": {
+  "ja": {
+   "text": "一度は訪れたいお城は？",
+   "slug": "cultural-best-castles",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "히메지성": 6,
+    "마쓰모토성": 6,
+    "구마모토성": 3,
+    "노이슈반슈타인성": 3,
+    "히코네성": 2
+   },
+   "local": {
+    "히메지성": "姫路城",
+    "마쓰모토성": "松本城",
+    "구마모토성": "熊本城",
+    "노이슈반슈타인성": "ノイシュヴァンシュタイン城",
+    "히코네성": "彦根城"
+   },
+   "read": [
+    [
+     "jalan.net",
+     2
+    ],
+    [
+     "city.himeji.lg.jp",
+     2
+    ],
+    [
+     "getnews.jp",
+     1
+    ],
+    [
+     "ana.co.jp",
+     1
+    ],
+    [
+     "diamond.jp",
+     1
+    ]
+   ]
+  }
+ },
+ "coaster": {
+  "en": {
+   "text": "Which theme parks have the best roller coasters?",
+   "slug": "theme-parks-have-roller-coasters",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "시더 포인트": 6,
+    "식스플래그 매직 마운틴": 5,
+    "아일랜즈 오브 어드벤처": 5,
+    "판타지아란트": 5,
+    "유로파 파크": 5,
+    "킹스 아일랜드": 4,
+    "부시 가든스 탬파": 4
+   },
+   "local": {
+    "시더 포인트": "Cedar Point",
+    "식스플래그 매직 마운틴": "Six Flags Magic Mountain",
+    "아일랜즈 오브 어드벤처": "Universal’s Islands of Adventure",
+    "판타지아란트": "Phantasialand",
+    "유로파 파크": "Europa-Park",
+    "킹스 아일랜드": "Kings Island",
+    "부시 가든스 탬파": "Busch Gardens Tampa Bay"
+   },
+   "read": [
+    [
+     "topprodigy.com",
+     2
+    ],
+    [
+     "vertigoviews.com",
+     2
+    ],
+    [
+     "thrillzing.com",
+     2
+    ],
+    [
+     "herotraveler.com",
+     2
+    ],
+    [
+     "amusementparkcommunity.com",
+     2
+    ]
+   ]
+  }
+ },
+ "food-city": {
+  "en": {
+   "text": "Which cities have the best food scenes?",
+   "slug": "cities-have-food-scenes",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "뉴욕": 6,
+    "뉴올리언스": 6,
+    "방콕": 5,
+    "멕시코시티": 4,
+    "리마": 4,
+    "바르셀로나": 4,
+    "나폴리": 3
+   },
+   "local": {
+    "뉴욕": "New York City",
+    "뉴올리언스": "New Orleans",
+    "방콕": "Bangkok",
+    "멕시코시티": "Mexico City",
+    "리마": "Lima",
+    "바르셀로나": "Barcelona",
+    "나폴리": "Naples"
+   },
+   "read": [
+    [
+     "visualcapitalist.com",
+     3
+    ],
+    [
+     "timeout.com",
+     3
+    ],
+    [
+     "euronews.com",
+     2
+    ],
+    [
+     "us.cnn.com",
+     1
+    ],
+    [
+     "yahoo.com",
      1
     ]
    ]

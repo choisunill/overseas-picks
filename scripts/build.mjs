@@ -1,7 +1,7 @@
 // Writes the whole site as static HTML into dist/. SITE_URL sets canonical links and the base path.
 import { readFile, writeFile, mkdir, cp, rm } from 'node:fs/promises';
 import { QUESTIONS } from '../src/questions.js';
-import { STORIES } from '../src/stories.js';
+import { STORIES, WAYS } from '../src/stories.js';
 const root = new URL('../', import.meta.url), dist = new URL('dist/', root);
 const SITE = (process.env.SITE_URL ?? 'http://localhost:4175').replace(/\/$/, ''), BASE = new URL(SITE + '/').pathname.replace(/\/$/, ''), NAME = '해외에선 뭐가 유명할까?';
 const json = f => readFile(new URL(f, root)).then(JSON.parse), counts = await json('data/counts.json'), status = await json('data/status.json').catch(() => ({ ok: true }));
@@ -41,20 +41,24 @@ const shell = ({ path, title, desc, body, home, hide }) => `<!doctype html>
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE}${path}">
 ${hide ? '<meta name="robots" content="noindex">' : ''}<meta property="og:type" content="website"><meta property="og:site_name" content="${NAME}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/og.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:url" content="${SITE}${path}">
 <meta name="theme-color" content="#ffcf33"><link rel="icon" href="${u('/icon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="${u('/style.css')}"><script>document.documentElement.classList.add('js')</script><script type="module" src="${u('/app.js')}"></script>
-</head><body${home ? ' class="home"' : ''}><header>${home ? '<span></span>' : `<a href="${u('/')}">${NAME}</a>`}<a class="mine" href="${u('/list/')}" data-count>담은 것</a></header><main>${status.ok === false ? '<p class="stale">새 답을 아직 받지 못했어요. 지난번에 받은 답으로 보여 드려요.</p>' : ''}${body}</main>
+</head><body${home ? ' class="home"' : ''}><header>${home ? '<span></span>' : `<a href="${u('/')}">${NAME}</a>`}<a class="mine" href="${u('/stories/')}">이야기</a><a class="mine" href="${u('/list/')}" data-count>담은 것</a></header><main>${status.ok === false ? '<p class="stale">새 답을 아직 받지 못했어요. 지난번에 받은 답으로 보여 드려요.</p>' : ''}${body}</main>
 <footer><p>AI가 일본어와 영어로 추천한 것을 모았어요. 판매 순위는 아니에요. ${day(latest)} 기준, 출처 ${link('https://www.genrank.com', 'GenRank.com')}</p></footer></body></html>`;
 const add = async (path, page) => { const f = new URL('.' + path + 'index.html', dist); await mkdir(new URL('.', f), { recursive: true }); await writeFile(f, shell({ path, ...page })); if (!page.hide) pages.push(path); };
 await rm(dist, { recursive: true, force: true }); await mkdir(dist, { recursive: true });
 for (const f of ['style.css', 'app.js', 'icon.svg', 'og.png', 'fonts']) await cp(new URL('src/' + f, root), new URL(f, dist), { recursive: true });
 
 for (const q of all) await add(`/${q.id}/`, { title: `${q.ask} 추천 이유까지`, desc: `${teaser(q)}. 왜 추천하는지 한국어로 짧게 정리했어요.`, body: `${machine(q)}<section class="more"><h2>${q.group === KO ? KO : q.group} 더 보기</h2><div class="chips">${all.filter(x => x.group === q.group && x !== q).map(x => chip(x, q.langs[0])).join('')}<a class="all" href="${u('/')}#${q.group === KO ? 'ko' : q.langs[0]}">전부 보기</a></div></section>` });
+const told = [];
 for (const [name, s] of Object.entries(STORIES)) {
   const at = all.flatMap(q => q.langs.map(l => [q, l])).filter(([q, l]) => things(q, l).some(t => t.name === name)); if (!at.length) { console.warn(`${name}: has a story but is on no list`); continue; }
-  const [q, l] = at[0], o = q.c[l].local[name];
-  await add(`/about/${s.id}/`, { title: `${name}, 어떻게 유명해졌을까?`, desc: `${s.what} ${s.hook}`, body: `<article class="story" data-panel="${l}"><h1>${name}</h1><p class="local" lang="${l}">${esc(o)}</p><p class="what">${s.what}</p><div class="do"><a href="${esc(photo(o))}" target="_blank" rel="noopener">사진 보기</a><button type="button" data-l="${l}" data-n="${esc(name)}" data-o="${esc(o)}" aria-pressed="false">담기</button></div>
+  const [q, l] = at[0], o = q.c[l].local[name]; told.push({ name, ...s });
+  await add(`/about/${s.id}/`, { title: `${name}, 어떻게 유명해졌을까?`, desc: `${s.what} ${s.hook}`, body: `<article class="story" data-panel="${l}"><h1>${name}</h1><p class="local" lang="${l}">${esc(o)}</p><p class="what">${s.what}</p><dl>${s.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl><div class="do"><a href="${esc(photo(o))}" target="_blank" rel="noopener">사진 보기</a><button type="button" data-l="${l}" data-n="${esc(name)}" data-o="${esc(o)}" aria-pressed="false">담기</button></div>
 <h2>${s.hook}</h2><ol>${s.steps.map(([w, x]) => `<li><b>${w}</b><p>${x}</p></li>`).join('')}</ol><p class="src">참고한 글: ${s.from.map(([n, h]) => link(h, n)).join(', ')}</p></article>
-<section class="more"><h2>함께 추천하는 것</h2><div class="chips">${at.map(([q, l]) => `<a href="${u(`/${q.id}/`)}#${l}">${LANG[l].name} ${q.short}</a>`).join('')}</div></section>` });
+<section class="more"><h2>함께 추천하는 것</h2><div class="chips">${at.map(([q, l]) => `<a href="${u(`/${q.id}/`)}#${l}">${LANG[l].name} ${q.short}</a>`).join('')}<a class="all" data-random href="${u('/stories/')}">다른 이야기 하나 보기</a></div></section>` });
 }
+const shelves = Object.entries(WAYS).map(([id, way]) => [id, way, told.filter(s => s.way === id)]).filter(x => x[2].length);
+await add('/stories/', { title: `어떻게 유명해졌을까? 제품과 여행지 이야기 ${told.length}가지`, desc: '해외에서 유명한 제품, 여행지, 드라마가 어떻게 알려졌는지 짧게 정리했어요.', body: `<div class="tales" data-tales><h1>어떻게 유명해졌을까?</h1><p class="do"><a data-random href="${u(`/about/${told[0].id}/`)}">아무거나 하나 보기</a></p><div class="chips">${shelves.map(([id, way]) => `<a href="#${id}">${way}</a>`).join('')}</div>
+${shelves.map(([id, way, list]) => `<section id="${id}"><h2>${way}</h2><ul>${list.map(s => `<li><a href="${u(`/about/${s.id}/`)}"><b>${s.name}</b><span>${s.hook}</span></a></li>`).join('')}</ul></section>`).join('')}<p class="src">추천에 나온 이름은 ${link('https://www.genrank.com', 'GenRank.com')}에서, 이야기는 쪽마다 적은 글에서 확인했어요.</p></div>` });
 await add('/', { home: true, title: `${NAME} 일본과 미국에서 꼽는 제품, 여행지, 영화`, desc: `일본과 미국에서 뭘 쓰고 어디로 가는지, AI 답 ${all.length}가지를 한국어로 정리했어요.`, body: `<h1>${NAME}</h1><div class="doors">${DOORS.map(door).join('')}</div>` });
 await add('/list/', { hide: true, title: `담은 것 | ${NAME}`, desc: '가게에서 그대로 보여 줄 수 있게 현지 이름으로 크게 보여 드려요.', body: `<section class="carry"><h1>담은 것</h1><p data-empty>아직 담은 것이 없어요. ${link(u('/'), '둘러보고 담기')}</p><div data-list></div><button type="button" data-copy hidden>목록 복사하기</button><p class="src">이 기기에만 저장돼요.</p></section>` });
 await writeFile(new URL('404.html', dist), shell({ path: '/404.html', title: `없는 쪽이에요 | ${NAME}`, desc: '찾는 쪽이 없어요.', body: `<section class="intro"><h1>이 질문은 여기 없어요</h1><p>${link(u('/'), '다른 질문 고르기')}</p></section>` }));

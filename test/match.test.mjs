@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { QUESTIONS } from '../src/questions.js';
+import { STORIES, WAYS } from '../src/stories.js';
 import { names } from '../scripts/match.js';
 const hit = (id, name, text, entities = []) => names({ response_text: text, entities }, QUESTIONS.find(q => q.id === id).things.find(t => t.name === name).re);
 test('one name is found in every language, and look-alikes are not', () => {
@@ -12,4 +13,9 @@ test('one name is found in every language, and look-alikes are not', () => {
   ]) assert.equal(hit(id, name, text), yes, text);
   assert.equal(hit('film', '기생충', '', [{ role: 'answer', name: 'Parasite' }]), true);
   assert.equal(new Set(QUESTIONS.map(q => q.id)).size, QUESTIONS.length);
+});
+test('every story has a maker, a shelf, steps and a source, and its own address', () => {
+  const things = new Set(QUESTIONS.flatMap(q => q.things.map(t => t.name))), all = Object.entries(STORIES);
+  for (const [name, s] of all) { assert.ok(things.has(name), name); assert.ok(WAYS[s.way], name); assert.ok(s.facts.length && s.what && s.hook && s.steps.length > 1, name); assert.ok(s.from.length && s.from.every(f => /^https?:/.test(f[1])), name); }
+  assert.equal(new Set(all.map(x => x[1].id)).size, all.length);
 });

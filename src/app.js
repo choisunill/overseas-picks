@@ -46,4 +46,14 @@ for (const box of $('[data-list]')) {
     try { await navigator.clipboard.writeText(text); b.textContent = '복사했어요'; } catch { b.textContent = '복사가 안 돼요. 화면을 캡처해 주세요'; }
   }));
 }
+// One story by chance. The stories page is the list, so nothing has to be kept twice.
+for (const a of $('[data-random]')) a.addEventListener('click', async e => {
+  if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+  e.preventDefault();
+  try {
+    const r = await fetch(new URL('stories/', new URL('.', import.meta.url))), page = new DOMParser().parseFromString(await r.text(), 'text/html');
+    const urls = $('.tales li a', page).map(x => x.getAttribute('href')).filter(h => h !== location.pathname);
+    location.href = urls[Math.floor(Math.random() * urls.length)] ?? a.href;
+  } catch { location.href = a.href; }
+});
 badge();

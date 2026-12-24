@@ -110,3 +110,18 @@ header .mine{font-size:16px}
 .story li{display:grid;grid-template-columns:116px 1fr;gap:14px;padding:18px 0;border-top:1px solid var(--side)}
 .story li:first-child{border-top:0}
 @media (max-width:480px){.story li{grid-template-columns:1fr;gap:2px}}
+.story dl{display:grid;gap:4px;margin-top:14px;font-size:17px}
+.story dl div{display:grid;grid-template-columns:116px 1fr;gap:14px}
+.story dt{color:var(--soft)}
+.story dd{margin:0;font-weight:600}
+.tales h1{padding:18px 0 10px}
+.tales section{scroll-margin-top:12px}
+.tales h2{margin:38px 0 10px;font-size:27px;line-height:1.35}
+.tales ul{margin:0;padding:6px 22px;list-style:none;background:var(--cap);border-radius:14px}
+.tales li+li{border-top:1px solid var(--side)}
+.tales li a{display:grid;gap:2px;padding:14px 0;color:var(--ink);text-decoration:none}
+.tales li b{font-size:20px;font-weight:600}
+.tales li a:hover b{text-decoration:underline}
+header .mine{margin-left:18px;white-space:nowrap}header :first-child+.mine{margin-left:auto}
+.tales .do{display:flex;margin:0}.tales .do a{padding:0 18px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none}
+@media (max-width:480px){.tales .chips a{min-height:44px;padding:0 12px;font-size:16px}header a{font-size:17px}}

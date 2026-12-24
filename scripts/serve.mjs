@@ -8,6 +8,6 @@ const type = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': '
 createServer(async (req, res) => {
   let p = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname));
   if (/[\\/]$/.test(p)) p += 'index.html';
-  try { const b = await readFile(join(dir, p)); res.writeHead(200, { 'content-type': type[extname(p)] ?? 'application/octet-stream' }).end(b); }
+  try { const b = await readFile(join(dir, p)); res.writeHead(200, { 'content-type': type[extname(p)] ?? 'application/octet-stream', ...(p.endsWith('.woff2') && { 'cache-control': 'max-age=3600' }) }).end(b); }
   catch { res.writeHead(404, { 'content-type': type['.html'] }).end(await readFile(join(dir, '404.html')).catch(() => 'not found')); }
 }).listen(4175, '127.0.0.1', () => console.log('http://localhost:4175'));
