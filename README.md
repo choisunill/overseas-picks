@@ -13,6 +13,11 @@ AI 답 출처: [GenRank.com](https://www.genrank.com) API v2
 
 같은 뜻의 질문을 일본어, 영어(북미), 한국어로 물은 AI 답을 씁니다. 답 두 편 이상에 나온 이름을 많이 나온 순서로 다섯 개까지 보여 줍니다. 판매 순위가 아닙니다. 추천 이유는 외국어 답을 읽고 한국어로 줄여 적었습니다. 이야기는 각 쪽에 적은 글을 읽고 새로 썼습니다.
 
+쓴 API 경로 (`scripts/api.mjs`)
+
+- `GET /api/v2/runs?language=` 새로 잰 주가 있는지 확인
+- `GET /api/v2/questions/{slug}/results?language=&week=` 정한 주의 답 받기
+
 받은 답의 원문은 올리지 않고, 이름이 나온 횟수(`data/counts.json`)만 올립니다.
 
 ## 돌리기
