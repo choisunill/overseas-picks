@@ -1,0 +1,2858 @@
+{
+ "film": {
+  "ko": {
+   "text": "역대 최고의 영화는?",
+   "slug": "greatest-films-all-time-ko",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "기생충": 2,
+    "동경 이야기": 4,
+    "시민 케인": 7,
+    "7인의 사무라이": 1,
+    "대부": 6,
+    "쇼생크 탈출": 6,
+    "잔느 딜망": 5,
+    "현기증": 7,
+    "사랑은 비를 타고": 0,
+    "카사블랑카": 0,
+    "화양연화": 4,
+    "2001: 스페이스 오디세이": 4
+   },
+   "local": {
+    "기생충": "기생충",
+    "동경 이야기": "동경 이야기",
+    "시민 케인": "시민 케인",
+    "7인의 사무라이": "7인의 사무라이",
+    "대부": "대부",
+    "쇼생크 탈출": "쇼생크 탈출",
+    "잔느 딜망": "잔느 딜망",
+    "현기증": "현기증",
+    "사랑은 비를 타고": "",
+    "카사블랑카": "",
+    "화양연화": "화양연화",
+    "2001: 스페이스 오디세이": "2001: 스페이스 오디세이"
+   },
+   "read": [
+    [
+     "namu.wiki",
+     5
+    ],
+    [
+     "ko.wikipedia.org",
+     4
+    ],
+    [
+     "blog.naver.com",
+     3
+    ],
+    [
+     "bfi.org.uk",
+     2
+    ],
+    [
+     "en.wikipedia.org",
+     2
+    ]
+   ]
+  },
+  "ja": {
+   "text": "映画史に残る最高傑作は？",
+   "slug": "greatest-films-all-time-ja",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "기생충": 0,
+    "동경 이야기": 6,
+    "시민 케인": 4,
+    "7인의 사무라이": 4,
+    "대부": 4,
+    "쇼생크 탈출": 3,
+    "잔느 딜망": 5,
+    "현기증": 3,
+    "사랑은 비를 타고": 0,
+    "카사블랑카": 0,
+    "화양연화": 0,
+    "2001: 스페이스 오디세이": 4
+   },
+   "local": {
+    "기생충": "",
+    "동경 이야기": "東京物語",
+    "시민 케인": "市民ケーン",
+    "7인의 사무라이": "七人の侍",
+    "대부": "ゴッドファーザー",
+    "쇼생크 탈출": "ショーシャンクの空に",
+    "잔느 딜망": "ジャンヌ・ディエルマン",
+    "현기증": "めまい",
+    "사랑은 비를 타고": "",
+    "카사블랑카": "",
+    "화양연화": "",
+    "2001: 스페이스 오디세이": "2001年宇宙の旅"
+   },
+   "read": [
+    [
+     "bfi.org.uk",
+     3
+    ],
+    [
+     "square.unext.jp",
+     3
+    ],
+    [
+     "sayuri.o.oo7.jp",
+     2
+    ],
+    [
+     "thewrap.com",
+     1
+    ],
+    [
+     "eiga.com",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the greatest films of all time?",
+   "slug": "greatest-films-all-time",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "기생충": 2,
+    "동경 이야기": 5,
+    "시민 케인": 6,
+    "7인의 사무라이": 5,
+    "대부": 6,
+    "쇼생크 탈출": 3,
+    "잔느 딜망": 5,
+    "현기증": 5,
+    "사랑은 비를 타고": 3,
+    "카사블랑카": 3,
+    "화양연화": 3,
+    "2001: 스페이스 오디세이": 5
+   },
+   "local": {
+    "기생충": "Parasite",
+    "동경 이야기": "Tokyo Story",
+    "시민 케인": "Citizen Kane",
+    "7인의 사무라이": "Seven Samurai",
+    "대부": "The Godfather",
+    "쇼생크 탈출": "The Shawshank Redemption",
+    "잔느 딜망": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+    "현기증": "Vertigo",
+    "사랑은 비를 타고": "Singin' in the Rain",
+    "카사블랑카": "Casablanca",
+    "화양연화": "In the Mood for Love",
+    "2001: 스페이스 오디세이": "2001: A Space Odyssey"
+   },
+   "read": [
+    [
+     "bfi.org.uk",
+     5
+    ],
+    [
+     "en.wikipedia.org",
+     4
+    ],
+    [
+     "imdb.com",
+     4
+    ],
+    [
+     "editorial.rottentomatoes.com",
+     3
+    ],
+    [
+     "criterionchannel.com",
+     2
+    ]
+   ]
+  }
+ },
+ "dish-soap": {
+  "ko": {
+   "text": "손에 순한 주방세제 추천해 줘",
+   "slug": "home-cleaning-best-dish-soap",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "야시노미": 0,
+    "큐큣토 핸드마일드": 0,
+    "프로쉬": 3,
+    "우타마로 키친": 0,
+    "프릴": 3,
+    "살림백서": 2,
+    "사소시각": 2,
+    "아토앤오투": 2
+   },
+   "local": {
+    "야시노미": "",
+    "큐큣토 핸드마일드": "",
+    "프로쉬": "프로쉬",
+    "우타마로 키친": "",
+    "프릴": "프릴 시크릿 오브 베이킹소다",
+    "살림백서": "살림백서 천연 유래 주방세제",
+    "사소시각": "사소시각 디어핸즈",
+    "아토앤오투": "아토앤오투"
+   },
+   "read": [
+    [
+     "nosearch.com",
+     4
+    ],
+    [
+     "blog.naver.com",
+     4
+    ],
+    [
+     "kimsungtae.co.kr",
+     1
+    ],
+    [
+     "goodtip.co.kr",
+     1
+    ],
+    [
+     "youtube.com",
+     1
+    ]
+   ]
+  },
+  "ja": {
+   "text": "手に優しい食器用洗剤は？",
+   "slug": "home-cleaning-best-dish-soap-ja",
+   "week": "2026-11-29",
+   "n": 5,
+   "hits": {
+    "야시노미": 5,
+    "큐큣토 핸드마일드": 4,
+    "프로쉬": 4,
+    "우타마로 키친": 2,
+    "프릴": 0,
+    "살림백서": 0,
+    "사소시각": 0,
+    "아토앤오투": 0
+   },
+   "local": {
+    "야시노미": "ヤシノミ洗剤",
+    "큐큣토 핸드마일드": "キュキュット ハンドマイルド",
+    "프로쉬": "フロッシュ",
+    "우타마로 키친": "ウタマロキッチン",
+    "프릴": "",
+    "살림백서": "",
+    "사소시각": "",
+    "아토앤오투": ""
+   },
+   "read": [
+    [
+     "handcarelab.com",
+     2
+    ],
+    [
+     "hands.net",
+     2
+    ],
+    [
+     "my-best.com",
+     2
+    ],
+    [
+     "kurashino-review.com",
+     1
+    ],
+    [
+     "selectap.com",
+     1
+    ]
+   ]
+  }
+ },
+ "cleaning": {
+  "ko": {
+   "text": "가성비 좋은 세제와 청소용품은?",
+   "slug": "budget-friendly-cleaning-laundry-supplies-ko",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "우타마로 클리너": 0,
+    "바 키퍼스 프렌드": 0,
+    "던 주방세제": 0,
+    "룩플러스 욕조 세정제": 0,
+    "매직 블록": 0,
+    "다이소": 6,
+    "퐁퐁": 3,
+    "홈스타": 5,
+    "베이킹소다": 5
+   },
+   "local": {
+    "우타마로 클리너": "",
+    "바 키퍼스 프렌드": "",
+    "던 주방세제": "",
+    "룩플러스 욕조 세정제": "",
+    "매직 블록": "",
+    "다이소": "다이소",
+    "퐁퐁": "퐁퐁",
+    "홈스타": "홈스타 락스와세제",
+    "베이킹소다": "LG생활건강 퐁퐁 베이킹소다"
+   },
+   "read": [
+    [
+     "blog.naver.com",
+     4
+    ],
+    [
+     "youtube.com",
+     3
+    ],
+    [
+     "thetrippick.com",
+     3
+    ],
+    [
+     "news.jkn.co.kr",
+     2
+    ],
+    [
+     "nosearch.com",
+     2
+    ]
+   ]
+  },
+  "ja": {
+   "text": "家の掃除におすすめの洗剤・掃除用品は？",
+   "slug": "household-cleaning-products-ja",
+   "week": "2026-11-29",
+   "n": 5,
+   "hits": {
+    "우타마로 클리너": 4,
+    "바 키퍼스 프렌드": 0,
+    "던 주방세제": 0,
+    "룩플러스 욕조 세정제": 3,
+    "매직 블록": 3,
+    "다이소": 0,
+    "퐁퐁": 0,
+    "홈스타": 0,
+    "베이킹소다": 4
+   },
+   "local": {
+    "우타마로 클리너": "ウタマロクリーナー",
+    "바 키퍼스 프렌드": "",
+    "던 주방세제": "",
+    "룩플러스 욕조 세정제": "ルックプラス バスタブクレンジング",
+    "매직 블록": "激落ちくん",
+    "다이소": "",
+    "퐁퐁": "",
+    "홈스타": "",
+    "베이킹소다": "重曹"
+   },
+   "read": [
+    [
+     "360life.shinyusha.co.jp",
+     3
+    ],
+    [
+     "yamada-denkiweb.com",
+     2
+    ],
+    [
+     "my-best.com",
+     2
+    ],
+    [
+     "stockroom.raksul.com",
+     2
+    ],
+    [
+     "yuusouji.com",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best budget-friendly cleaning and laundry supplies?",
+   "slug": "budget-friendly-cleaning-laundry-supplies",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "우타마로 클리너": 0,
+    "바 키퍼스 프렌드": 3,
+    "던 주방세제": 6,
+    "룩플러스 욕조 세정제": 0,
+    "매직 블록": 2,
+    "다이소": 0,
+    "퐁퐁": 0,
+    "홈스타": 0,
+    "베이킹소다": 5
+   },
+   "local": {
+    "우타마로 클리너": "",
+    "바 키퍼스 프렌드": "Bar Keepers Friend",
+    "던 주방세제": "Dawn",
+    "룩플러스 욕조 세정제": "",
+    "매직 블록": "Mr. Clean Magic Erasers",
+    "다이소": "",
+    "퐁퐁": "",
+    "홈스타": "",
+    "베이킹소다": "Baking soda"
+   },
+   "read": [
+    [
+     "consumerreports.org",
+     3
+    ],
+    [
+     "reddit.com",
+     3
+    ],
+    [
+     "thekitchn.com",
+     2
+    ],
+    [
+     "apartmenttherapy.com",
+     2
+    ],
+    [
+     "youtube.com",
+     2
+    ]
+   ]
+  }
+ },
+ "knife": {
+  "ko": {
+   "text": "잘 드는 주방칼 브랜드 추천해 줘",
+   "slug": "home-cookware-best-kitchen-knife",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "글로벌": 5,
+    "토지로": 1,
+    "세키마고로쿠": 1,
+    "사카이 다카유키": 1,
+    "슌": 4,
+    "카이": 3,
+    "미소노": 0,
+    "쯔빌링": 5,
+    "빅토리녹스": 4,
+    "뷔스토프": 4,
+    "도루코": 3
+   },
+   "local": {
+    "글로벌": "Global",
+    "토지로": "토지로",
+    "세키마고로쿠": "시모무라 세키마고로쿠",
+    "사카이 다카유키": "사카이 타카유키",
+    "슌": "Shun",
+    "카이": "카이",
+    "미소노": "",
+    "쯔빌링": "쯔빌링",
+    "빅토리녹스": "Victorinox",
+    "뷔스토프": "볼프",
+    "도루코": "도루코 마이셰프"
+   },
+   "read": [
+    [
+     "nosearch.com",
+     3
+    ],
+    [
+     "aico.tistory.com",
+     2
+    ],
+    [
+     "blog.naver.com",
+     2
+    ],
+    [
+     "diyrated.com",
+     1
+    ],
+    [
+     "cookcraftandcreate.com",
+     1
+    ]
+   ]
+  },
+  "ja": {
+   "text": "よく切れる包丁のブランドは？",
+   "slug": "home-cookware-best-kitchen-knife-ja",
+   "week": "2026-11-29",
+   "n": 5,
+   "hits": {
+    "글로벌": 5,
+    "토지로": 4,
+    "세키마고로쿠": 4,
+    "사카이 다카유키": 3,
+    "슌": 3,
+    "카이": 4,
+    "미소노": 3,
+    "쯔빌링": 2,
+    "빅토리녹스": 1,
+    "뷔스토프": 0,
+    "도루코": 0
+   },
+   "local": {
+    "글로벌": "GLOBAL",
+    "토지로": "藤次郎",
+    "세키마고로쿠": "関孫六",
+    "사카이 다카유키": "堺孝行",
+    "슌": "旬",
+    "카이": "貝印",
+    "미소노": "ミソノ 包丁",
+    "쯔빌링": "ZWILLING",
+    "빅토리녹스": "ビクトリノックス",
+    "뷔스토프": "",
+    "도루코": ""
+   },
+   "read": [
+    [
+     "my-best.com",
+     3
+    ],
+    [
+     "dinos.co.jp",
+     2
+    ],
+    [
+     "360life.shinyusha.co.jp",
+     1
+    ],
+    [
+     "ijirako.com",
+     1
+    ],
+    [
+     "kakaku.com",
+     1
+    ]
+   ]
+  }
+ },
+ "island": {
+  "ko": {
+   "text": "여행하기 가장 좋은 섬은 어디인가?",
+   "slug": "islands-visit-ko",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "아조레스": 0,
+    "세이셸": 1,
+    "사르데냐": 0,
+    "갈라파고스": 2,
+    "보라보라": 2,
+    "팔라완": 2,
+    "코사무이": 2,
+    "시칠리아": 0,
+    "몰디브": 4,
+    "페로 제도": 0,
+    "발리": 3,
+    "제주": 5
+   },
+   "local": {
+    "아조레스": "",
+    "세이셸": "세이셸",
+    "사르데냐": "",
+    "갈라파고스": "에콰도르 갈라파고스 제도",
+    "보라보라": "보라보라",
+    "팔라완": "팔라완",
+    "코사무이": "코 사무이",
+    "시칠리아": "",
+    "몰디브": "몰디브",
+    "페로 제도": "",
+    "발리": "발리",
+    "제주": "제주"
+   },
+   "read": [
+    [
+     "blog.naver.com",
+     4
+    ],
+    [
+     "internationaltraveller.com",
+     1
+    ],
+    [
+     "timeout.com",
+     1
+    ],
+    [
+     "blog.bangkokair.com",
+     1
+    ],
+    [
+     "wtp.travel",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best islands to visit?",
+   "slug": "islands-visit",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "아조레스": 4,
+    "세이셸": 5,
+    "사르데냐": 4,
+    "갈라파고스": 4,
+    "보라보라": 4,
+    "팔라완": 5,
+    "코사무이": 3,
+    "시칠리아": 3,
+    "몰디브": 5,
+    "페로 제도": 2,
+    "발리": 1,
+    "제주": 0
+   },
+   "local": {
+    "아조레스": "Azores",
+    "세이셸": "Seychelles",
+    "사르데냐": "Sardinia",
+    "갈라파고스": "Galápagos Islands",
+    "보라보라": "Bora Bora",
+    "팔라완": "Palawan, Philippines",
+    "코사무이": "Koh Samui, Thailand",
+    "시칠리아": "Sicily",
+    "몰디브": "Maldives",
+    "페로 제도": "Faroe Islands",
+    "발리": "Bali",
+    "제주": ""
+   },
+   "read": [
+    [
+     "danflyingsolo.com",
+     4
+    ],
+    [
+     "timeout.com",
+     2
+    ],
+    [
+     "blog.bangkokair.com",
+     2
+    ],
+    [
+     "neverendingfootsteps.com",
+     2
+    ],
+    [
+     "travel.usnews.com",
+     2
+    ]
+   ]
+  }
+ },
+ "k-skincare": {
+  "ko": {
+   "text": "기초 화장품 브랜드 추천해 줘",
+   "slug": "beauty-skincare-best-general-4",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "코스알엑스": 2,
+    "조선미녀": 0,
+    "라네즈": 1,
+    "스킨1004": 0,
+    "설화수": 2,
+    "아누아": 1,
+    "메디큐브": 1,
+    "토리든": 6,
+    "라운드랩": 5,
+    "에스트라": 6,
+    "일리윤": 4
+   },
+   "local": {
+    "코스알엑스": "COSRX",
+    "조선미녀": "",
+    "라네즈": "라네즈",
+    "스킨1004": "",
+    "설화수": "설화수",
+    "아누아": "아누아",
+    "메디큐브": "Medicube",
+    "토리든": "토리든",
+    "라운드랩": "라운드랩",
+    "에스트라": "Aestura",
+    "일리윤": "일리윤"
+   },
+   "read": [
+    [
+     "hwahae.co.kr",
+     3
+    ],
+    [
+     "glowpick.com",
+     3
+    ],
+    [
+     "blog.naver.com",
+     3
+    ],
+    [
+     "v.daum.net",
+     1
+    ],
+    [
+     "en.wikipedia.org",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "Which Korean skincare brands are the best?",
+   "slug": "korean-skincare-brands",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "코스알엑스": 6,
+    "조선미녀": 6,
+    "라네즈": 6,
+    "스킨1004": 5,
+    "설화수": 5,
+    "아누아": 4,
+    "메디큐브": 4,
+    "토리든": 4,
+    "라운드랩": 4,
+    "에스트라": 3,
+    "일리윤": 1
+   },
+   "local": {
+    "코스알엑스": "Cosrx",
+    "조선미녀": "Beauty of Joseon",
+    "라네즈": "Laneige",
+    "스킨1004": "SKIN1004",
+    "설화수": "Sulwhasoo",
+    "아누아": "Anua",
+    "메디큐브": "Medicube",
+    "토리든": "Torriden",
+    "라운드랩": "Round Lab",
+    "에스트라": "Aestura",
+    "일리윤": "Illiyoon"
+   },
+   "read": [
+    [
+     "korean-skincare-store.com",
+     3
+    ],
+    [
+     "hannaru.com",
+     3
+    ],
+    [
+     "qogita.com",
+     2
+    ],
+    [
+     "biodance.com",
+     2
+    ],
+    [
+     "allure.com",
+     2
+    ]
+   ]
+  }
+ },
+ "cushion": {
+  "ko": {
+   "text": "커버력 좋은 쿠션 팩트 추천해 줘",
+   "slug": "beauty-base-makeup-best-general-2",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "티르티르": 2,
+    "퓌": 1,
+    "클리오": 6,
+    "헤라": 5,
+    "에스쁘아": 4,
+    "정샘물": 2,
+    "에스티 로더": 0,
+    "나스": 0,
+    "세잔느": 0
+   },
+   "local": {
+    "티르티르": "티르티르 마스크 핏 레드 쿠션",
+    "퓌": "퓌 쿠션 글래스",
+    "클리오": "클리오 킬커버 파운웨어 쿠션",
+    "헤라": "헤라 블랙 쿠션",
+    "에스쁘아": "에스쁘아 프로 테일러 비 벨벳 커버 쿠션",
+    "정샘물": "정샘물 스킨 누더 커버레이어 쿠션",
+    "에스티 로더": "",
+    "나스": "",
+    "세잔느": ""
+   },
+   "read": [
+    [
+     "blog.naver.com",
+     4
+    ],
+    [
+     "glowpick.com",
+     3
+    ],
+    [
+     "youtube.com",
+     3
+    ],
+    [
+     "amoremall.com",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ]
+   ]
+  },
+  "ja": {
+   "text": "カバー力の高いクッションファンデは？",
+   "slug": "beauty-base-makeup-best-general-2-ja",
+   "week": "2026-11-29",
+   "n": 5,
+   "hits": {
+    "티르티르": 3,
+    "퓌": 2,
+    "클리오": 1,
+    "헤라": 1,
+    "에스쁘아": 0,
+    "정샘물": 0,
+    "에스티 로더": 2,
+    "나스": 2,
+    "세잔느": 2
+   },
+   "local": {
+    "티르티르": "TIRTIR マスク フィット レッド クッション",
+    "퓌": "fwee オールデイカバーブラッククッション",
+    "클리오": "CLIO キル カバー ザ ニュー ファンウェア クッション",
+    "헤라": "HERA ブラッククッション",
+    "에스쁘아": "",
+    "정샘물": "",
+    "에스티 로더": "エスティ ローダー ダブル ウェア スキンフィット クッション",
+    "나스": "NARS ライトリフレクティング セラムクッションファンデーション",
+    "세잔느": "セザンヌ セラムクッションファンデーション"
+   },
+   "read": [
+    [
+     "cosme.net",
+     3
+    ],
+    [
+     "biteki.com",
+     3
+    ],
+    [
+     "i-voce.jp",
+     2
+    ],
+    [
+     "360life.shinyusha.co.jp",
+     2
+    ],
+    [
+     "my-best.com",
+     2
+    ]
+   ]
+  }
+ },
+ "toner-pad": {
+  "ko": {
+   "text": "피부 진정에 좋은 토너 패드 추천해 줘",
+   "slug": "beauty-toner-best-general-4",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "토리든": 0,
+    "VT": 0,
+    "니들리": 0,
+    "메디큐브": 1,
+    "스킨푸드": 5,
+    "메디힐": 6,
+    "아누아": 5,
+    "아비브": 2,
+    "셀퓨전씨": 2
+   },
+   "local": {
+    "토리든": "",
+    "VT": "",
+    "니들리": "",
+    "메디큐브": "Medicube PDRN 핑크 콜라겐 토닝 젤 토너 패드",
+    "스킨푸드": "스킨푸드 캐롯 카로틴 카밍 워터패드",
+    "메디힐": "메디힐 티트리 트러블 패드",
+    "아누아": "아누아 어성초 77 클리어 패드",
+    "아비브": "아비브 어성초 스팟 패드 카밍 터치",
+    "셀퓨전씨": "셀퓨전씨 — 포스트 알파 쿨링 패드"
+   },
+   "read": [
+    [
+     "glowpick.com",
+     4
+    ],
+    [
+     "blog.naver.com",
+     3
+    ],
+    [
+     "hwahae.co.kr",
+     2
+    ],
+    [
+     "oliveyoung.co.kr",
+     2
+    ],
+    [
+     "carepick-review.tistory.com",
+     2
+    ]
+   ]
+  },
+  "ja": {
+   "text": "おすすめのトナーパッドは？",
+   "slug": "toner-pads-ja",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "토리든": 4,
+    "VT": 4,
+    "니들리": 3,
+    "메디큐브": 2,
+    "스킨푸드": 2,
+    "메디힐": 3,
+    "아누아": 0,
+    "아비브": 1,
+    "셀퓨전씨": 0
+   },
+   "local": {
+    "토리든": "Torriden",
+    "VT": "VT COSMETICS シカマイルドトナーパッド",
+    "니들리": "NEEDLY デイリートナーパッド",
+    "메디큐브": "メディキューブ ゼロ毛穴パッド2.0",
+    "스킨푸드": "SKINFOOD キャロットカロテン",
+    "메디힐": "MEDIHEAL 茶樹 パッド",
+    "아누아": "Anua",
+    "아비브": "Abib ドクダミスポットパッド カーミングタッチ",
+    "셀퓨전씨": ""
+   },
+   "read": [
+    [
+     "cosme.net",
+     3
+    ],
+    [
+     "lipscosme.com",
+     3
+    ],
+    [
+     "360life.shinyusha.co.jp",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ],
+    [
+     "pick-navi.com",
+     1
+    ]
+   ]
+  }
+ },
+ "sunscreen": {
+  "ko": {
+   "text": "가장 좋은 선크림은?",
+   "slug": "sunscreens-ko",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "아넷사": 0,
+    "비오레 아쿠아리치": 1,
+    "엘타MD": 1,
+    "수퍼굽": 1,
+    "스킨아쿠아": 0,
+    "라운드랩": 6,
+    "조선미녀": 4,
+    "닥터지": 3,
+    "구달": 3
+   },
+   "local": {
+    "아넷사": "",
+    "비오레 아쿠아리치": "비오레 UV 아쿠아 리치 워터리 에센스",
+    "엘타MD": "EltaMD UV Clear",
+    "수퍼굽": "Supergoop Play SPF50",
+    "스킨아쿠아": "",
+    "라운드랩": "라운드랩 자작나무 수분 선크림",
+    "조선미녀": "Beauty of Joseon Relief Sun",
+    "닥터지": "닥터지 그린 마일드 업 선 플러스",
+    "구달": "구달 맑은 어성초 진정 수분 선크림"
+   },
+   "read": [
+    [
+     "hwahae.co.kr",
+     3
+    ],
+    [
+     "blog.naver.com",
+     3
+    ],
+    [
+     "mirai-skin.com",
+     2
+    ],
+    [
+     "maxmom-s-nomad-life.tistory.com",
+     2
+    ],
+    [
+     "cnn.com",
+     1
+    ]
+   ]
+  },
+  "ja": {
+   "text": "おすすめの日焼け止めは？",
+   "slug": "sunscreens-ja",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "아넷사": 5,
+    "비오레 아쿠아리치": 5,
+    "엘타MD": 0,
+    "수퍼굽": 0,
+    "스킨아쿠아": 4,
+    "라운드랩": 0,
+    "조선미녀": 0,
+    "닥터지": 0,
+    "구달": 0
+   },
+   "local": {
+    "아넷사": "アネッサ",
+    "비오레 아쿠아리치": "ビオレUV アクアリッチ",
+    "엘타MD": "",
+    "수퍼굽": "",
+    "스킨아쿠아": "スキンアクア",
+    "라운드랩": "",
+    "조선미녀": "",
+    "닥터지": "",
+    "구달": ""
+   },
+   "read": [
+    [
+     "360life.shinyusha.co.jp",
+     2
+    ],
+    [
+     "biteki.com",
+     2
+    ],
+    [
+     "maquia.hpplus.jp",
+     2
+    ],
+    [
+     "kao.com",
+     2
+    ],
+    [
+     "shiseido.co.jp",
+     2
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best sunscreens?",
+   "slug": "sunscreens",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "아넷사": 0,
+    "비오레 아쿠아리치": 0,
+    "엘타MD": 3,
+    "수퍼굽": 4,
+    "스킨아쿠아": 0,
+    "라운드랩": 1,
+    "조선미녀": 0,
+    "닥터지": 0,
+    "구달": 0
+   },
+   "local": {
+    "아넷사": "",
+    "비오레 아쿠아리치": "",
+    "엘타MD": "EltaMD UV Clear",
+    "수퍼굽": "Supergoop!",
+    "스킨아쿠아": "",
+    "라운드랩": "Round Lab Birch Juice Moisturizing Sunscreen SPF 50+",
+    "조선미녀": "",
+    "닥터지": "",
+    "구달": ""
+   },
+   "read": [
+    [
+     "fortune.com",
+     2
+    ],
+    [
+     "forbes.com",
+     2
+    ],
+    [
+     "nbcnews.com",
+     2
+    ],
+    [
+     "today.com",
+     2
+    ],
+    [
+     "allure.com",
+     2
+    ]
+   ]
+  }
+ },
+ "k-drama": {
+  "ja": {
+   "text": "韓国ドラマの歴代最高傑作は？",
+   "slug": "korean-dramas-all-time-ja",
+   "week": "2026-11-29",
+   "n": 5,
+   "hits": {
+    "사랑의 불시착": 4,
+    "오징어 게임": 0,
+    "도깨비": 4,
+    "응답하라 1988": 4,
+    "눈물의 여왕": 3,
+    "더 글로리": 0,
+    "태양의 후예": 0,
+    "나의 아저씨": 2,
+    "폭싹 속았수다": 0
+   },
+   "local": {
+    "사랑의 불시착": "愛の不時着",
+    "오징어 게임": "",
+    "도깨비": "トッケビ〜君がくれた愛しい日々〜",
+    "응답하라 1988": "応答せよ 1988",
+    "눈물의 여왕": "涙の女王",
+    "더 글로리": "",
+    "태양의 후예": "",
+    "나의 아저씨": "マイ・ディア・ミスター〜私のおじさん〜",
+    "폭싹 속았수다": ""
+   },
+   "read": [
+    [
+     "kandora-days.com",
+     2
+    ],
+    [
+     "yomuno.jp",
+     2
+    ],
+    [
+     "nlab.itmedia.co.jp",
+     2
+    ],
+    [
+     "nendai-ryuukou.com",
+     1
+    ],
+    [
+     "ciatr.jp",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "Which K-dramas are most popular globally?",
+   "slug": "k-dramas-popular-globally",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "사랑의 불시착": 5,
+    "오징어 게임": 5,
+    "도깨비": 3,
+    "응답하라 1988": 2,
+    "눈물의 여왕": 4,
+    "더 글로리": 3,
+    "태양의 후예": 3,
+    "나의 아저씨": 2,
+    "폭싹 속았수다": 3
+   },
+   "local": {
+    "사랑의 불시착": "Crash Landing on You",
+    "오징어 게임": "Squid Game",
+    "도깨비": "Goblin",
+    "응답하라 1988": "Reply 1988",
+    "눈물의 여왕": "Queen of Tears",
+    "더 글로리": "The Glory",
+    "태양의 후예": "Descendants of the Sun",
+    "나의 아저씨": "My Mister",
+    "폭싹 속았수다": "When Life Gives You Tangerines"
+   },
+   "read": [
+    [
+     "whats-on-netflix.com",
+     3
+    ],
+    [
+     "imdb.com",
+     3
+    ],
+    [
+     "tatlerasia.com",
+     2
+    ],
+    [
+     "koreaboo.com",
+     2
+    ],
+    [
+     "netflix.com",
+     2
+    ]
+   ]
+  }
+ },
+ "k-film": {
+  "en": {
+   "text": "What are the best Korean films for newcomers?",
+   "slug": "korean-films-newcomers",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "부산행": 6,
+    "기생충": 5,
+    "살인의 추억": 5,
+    "올드보이": 5,
+    "아가씨": 4,
+    "버닝": 4
+   },
+   "local": {
+    "부산행": "Train to Busan",
+    "기생충": "Parasite",
+    "살인의 추억": "Memories of Murder",
+    "올드보이": "Oldboy",
+    "아가씨": "The Handmaiden",
+    "버닝": "Burning"
+   },
+   "read": [
+    [
+     "moviebase.app",
+     2
+    ],
+    [
+     "gamerant.com",
+     2
+    ],
+    [
+     "blog.langtrack.app",
+     2
+    ],
+    [
+     "koreanallday.com",
+     2
+    ],
+    [
+     "imdb.com",
+     2
+    ]
+   ]
+  }
+ },
+ "kimchi": {
+  "en": {
+   "text": "What are the best store-bought kimchi brands?",
+   "slug": "store-bought-kimchi-brands",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "종가": 6,
+    "비비고": 3,
+    "마더인로스": 3,
+    "토바기": 2,
+    "서울김치(럭키푸드)": 3,
+    "선자스": 3
+   },
+   "local": {
+    "종가": "Jongga",
+    "비비고": "Bibigo",
+    "마더인로스": "Mother-in-Law’s",
+    "토바기": "Tobagi",
+    "서울김치(럭키푸드)": "Lucky Foods Seoul Kimchi",
+    "선자스": "Sunja’s"
+   },
+   "read": [
+    [
+     "kimchiguide.com",
+     4
+    ],
+    [
+     "koreanhomecook.com",
+     3
+    ],
+    [
+     "eatthis.com",
+     3
+    ],
+    [
+     "yahoo.com",
+     2
+    ],
+    [
+     "tasteofhome.com",
+     2
+    ]
+   ]
+  }
+ },
+ "snack": {
+  "ja": {
+   "text": "おいしいスナック菓子は？",
+   "slug": "snacks-chips-ja",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "가루비 포테토칩": 3,
+    "자가리코": 4,
+    "캐러멜콘": 3,
+    "갓파에비센": 3,
+    "가타아게 포테토": 5,
+    "레이즈": 0,
+    "타키스": 0,
+    "케틀 브랜드 허니 디종": 0,
+    "치즈잇": 0,
+    "케이프 코드": 0
+   },
+   "local": {
+    "가루비 포테토칩": "カルビー ポテトチップス",
+    "자가리코": "じゃがりこ",
+    "캐러멜콘": "東ハト キャラメルコーン",
+    "갓파에비센": "かっぱえびせん",
+    "가타아게 포테토": "堅あげポテト",
+    "레이즈": "",
+    "타키스": "",
+    "케틀 브랜드 허니 디종": "",
+    "치즈잇": "",
+    "케이프 코드": ""
+   },
+   "read": [
+    [
+     "my-best.com",
+     2
+    ],
+    [
+     "delicious-life.jp",
+     1
+    ],
+    [
+     "brushup-today.com",
+     1
+    ],
+    [
+     "mognavi.jp",
+     1
+    ],
+    [
+     "tabiiro.jp",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best snacks and chips?",
+   "slug": "snacks-chips",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "가루비 포테토칩": 0,
+    "자가리코": 0,
+    "캐러멜콘": 0,
+    "갓파에비센": 0,
+    "가타아게 포테토": 0,
+    "레이즈": 4,
+    "타키스": 3,
+    "케틀 브랜드 허니 디종": 4,
+    "치즈잇": 3,
+    "케이프 코드": 3
+   },
+   "local": {
+    "가루비 포테토칩": "",
+    "자가리코": "",
+    "캐러멜콘": "",
+    "갓파에비센": "",
+    "가타아게 포테토": "",
+    "레이즈": "Lay’s Classic",
+    "타키스": "Takis Fuego",
+    "케틀 브랜드 허니 디종": "Kettle Brand Honey Dijon",
+    "치즈잇": "Cheez-It",
+    "케이프 코드": "Cape Cod Kettle Cooked"
+   },
+   "read": [
+    [
+     "sporked.com",
+     3
+    ],
+    [
+     "tastingtable.com",
+     3
+    ],
+    [
+     "ringly.io",
+     2
+    ],
+    [
+     "reddit.com",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ]
+   ]
+  }
+ },
+ "ramen": {
+  "ja": {
+   "text": "おいしいカップ麺・インスタントラーメンは？",
+   "slug": "instant-ramen-brands-ja",
+   "week": "2026-11-29",
+   "n": 5,
+   "hits": {
+    "삿포로 이치방": 3,
+    "컵누들": 5,
+    "스고멘": 3,
+    "닛신 라오": 3,
+    "신라면": 1,
+    "마마": 0,
+    "인도미 미고렝": 0,
+    "마루짱": 5,
+    "불닭볶음면": 1
+   },
+   "local": {
+    "삿포로 이치방": "サッポロ一番",
+    "컵누들": "カップヌードル",
+    "스고멘": "凄麺",
+    "닛신 라오": "日清ラ王",
+    "신라면": "農心 辛ラーメン",
+    "마마": "",
+    "인도미 미고렝": "",
+    "마루짱": "マルちゃん正麺",
+    "불닭볶음면": "三養食品 ブルダック炒め麺"
+   },
+   "read": [
+    [
+     "my-best.com",
+     4
+    ],
+    [
+     "nlab.itmedia.co.jp",
+     1
+    ],
+    [
+     "news.yahoo.co.jp",
+     1
+    ],
+    [
+     "mognavi.jp",
+     1
+    ],
+    [
+     "ranking.net",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best instant ramen brands?",
+   "slug": "instant-ramen-brands",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "삿포로 이치방": 6,
+    "컵누들": 1,
+    "스고멘": 0,
+    "닛신 라오": 0,
+    "신라면": 5,
+    "마마": 3,
+    "인도미 미고렝": 4,
+    "마루짱": 2,
+    "불닭볶음면": 4
+   },
+   "local": {
+    "삿포로 이치방": "Sapporo Ichiban",
+    "컵누들": "cup noodles",
+    "스고멘": "",
+    "닛신 라오": "",
+    "신라면": "Shin Ramyun",
+    "마마": "MAMA noodles",
+    "인도미 미고렝": "Indomie Mi Goreng",
+    "마루짱": "Maruchan",
+    "불닭볶음면": "Samyang Buldak"
+   },
+   "read": [
+    [
+     "thekitchn.com",
+     3
+    ],
+    [
+     "sporked.com",
+     3
+    ],
+    [
+     "shopping.yahoo.com",
+     2
+    ],
+    [
+     "tasteofhome.com",
+     2
+    ],
+    [
+     "buzzfeed.com",
+     2
+    ]
+   ]
+  }
+ },
+ "candy": {
+  "en": {
+   "text": "What are the best candy brands?",
+   "slug": "candy-brands",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "스키틀즈": 6,
+    "사워패치키즈": 5,
+    "트윅스": 5,
+    "스니커즈": 5,
+    "킷캣": 5,
+    "엠앤엠즈": 5,
+    "리세스": 6
+   },
+   "local": {
+    "스키틀즈": "Skittles",
+    "사워패치키즈": "Sour Patch Kids",
+    "트윅스": "Twix",
+    "스니커즈": "Snickers",
+    "킷캣": "Kit Kat",
+    "엠앤엠즈": "M&M's",
+    "리세스": "Reese's"
+   },
+   "read": [
+    [
+     "2foodtrippers.com",
+     4
+    ],
+    [
+     "tastingtable.com",
+     4
+    ],
+    [
+     "tojexpress.com",
+     3
+    ],
+    [
+     "candyfavorites.com",
+     2
+    ],
+    [
+     "snackandbakery.com",
+     2
+    ]
+   ]
+  }
+ },
+ "curry": {
+  "ja": {
+   "text": "おいしいレトルトカレーは？",
+   "slug": "food-instant-best-retort-curry",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "메이지 긴자 카레": 3,
+    "신주쿠 나카무라야": 5,
+    "무인양품 그린 카레": 6,
+    "본카레 네오": 3,
+    "프로 퀄리티 카레": 4,
+    "야마모리 그린 카레": 4
+   },
+   "local": {
+    "메이지 긴자 카레": "明治 銀座カリー 中辛",
+    "신주쿠 나카무라야": "新宿中村屋 THE 濃厚 リッチスパイシーカリー",
+    "무인양품 그린 카레": "無印良品 カレー グリーン",
+    "본카레 네오": "大塚食品 ボンカレーネオ",
+    "프로 퀄리티 카레": "プロクオリティ カレー 中辛",
+    "야마모리 그린 카레": "ヤマモリ グリーンカレー"
+   },
+   "read": [
+    [
+     "my-best.com",
+     4
+    ],
+    [
+     "sbfoods.co.jp",
+     2
+    ],
+    [
+     "detail.chiebukuro.yahoo.co.jp",
+     2
+    ],
+    [
+     "nlab.itmedia.co.jp",
+     1
+    ],
+    [
+     "mognavi.jp",
+     1
+    ]
+   ]
+  }
+ },
+ "dashi": {
+  "ja": {
+   "text": "おすすめのだしパック・顆粒だしは？",
+   "slug": "food-condiments-best-dashi",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "가야노야 다시": 6,
+    "혼다시": 5,
+    "야마키 다시팩": 3,
+    "소자이료쿠 다시": 3,
+    "야스마루 만능 다시": 2
+   },
+   "local": {
+    "가야노야 다시": "久原本家 茅乃舎だし",
+    "혼다시": "ほんだし",
+    "야마키 다시팩": "ヤマキ だしパック",
+    "소자이료쿠 다시": "素材力だし 本かつおだし",
+    "야스마루 만능 다시": "高橋商店 やすまる 和風万能だし"
+   },
+   "read": [
+    [
+     "360life.shinyusha.co.jp",
+     4
+    ],
+    [
+     "rankingkong.jp",
+     2
+    ],
+    [
+     "kubara.jp",
+     2
+    ],
+    [
+     "ajinomoto.co.jp",
+     2
+    ],
+    [
+     "food.biglobe.ne.jp",
+     1
+    ]
+   ]
+  }
+ },
+ "ice-cream": {
+  "ko": {
+   "text": "가장 맛있는 아이스크림은?",
+   "slug": "ice-cream-brands-ko",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "초코 모나카 점보": 0,
+    "메이지 슈퍼컵": 0,
+    "하겐다즈": 3,
+    "아즈키바": 0,
+    "모우": 0,
+    "벤앤제리스": 3,
+    "제니스": 0,
+    "틸라묵": 0,
+    "밴 루윈": 0
+   },
+   "local": {
+    "초코 모나카 점보": "",
+    "메이지 슈퍼컵": "",
+    "하겐다즈": "하겐다즈 커피맛",
+    "아즈키바": "",
+    "모우": "",
+    "벤앤제리스": "벤앤제리스 초콜릿 퍼지 브라우니",
+    "제니스": "",
+    "틸라묵": "",
+    "밴 루윈": ""
+   },
+   "read": [
+    [
+     "blog.naver.com",
+     5
+    ],
+    [
+     "a-ha.io",
+     2
+    ],
+    [
+     "upkr.app",
+     1
+    ],
+    [
+     "hyugajung.tistory.com",
+     1
+    ],
+    [
+     "maestrovirtuale.com",
+     1
+    ]
+   ]
+  },
+  "ja": {
+   "text": "一番おいしい市販のアイスは？",
+   "slug": "ice-cream-brands-ja",
+   "week": "2026-11-29",
+   "n": 5,
+   "hits": {
+    "초코 모나카 점보": 5,
+    "메이지 슈퍼컵": 4,
+    "하겐다즈": 5,
+    "아즈키바": 2,
+    "모우": 2,
+    "벤앤제리스": 0,
+    "제니스": 0,
+    "틸라묵": 0,
+    "밴 루윈": 0
+   },
+   "local": {
+    "초코 모나카 점보": "森永製菓 チョコモナカジャンボ",
+    "메이지 슈퍼컵": "明治 エッセル スーパーカップ 超バニラ",
+    "하겐다즈": "ハーゲンダッツ",
+    "아즈키바": "あずきバー",
+    "모우": "森永乳業 MOW バニラ",
+    "벤앤제리스": "",
+    "제니스": "",
+    "틸라묵": "",
+    "밴 루윈": ""
+   },
+   "read": [
+    [
+     "my-best.com",
+     3
+    ],
+    [
+     "shopping.google.com",
+     2
+    ],
+    [
+     "choice.ameba.jp",
+     1
+    ],
+    [
+     "mognavi.jp",
+     1
+    ],
+    [
+     "kakaku.com",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best ice cream brands?",
+   "slug": "ice-cream-brands",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "초코 모나카 점보": 0,
+    "메이지 슈퍼컵": 0,
+    "하겐다즈": 6,
+    "아즈키바": 0,
+    "모우": 0,
+    "벤앤제리스": 6,
+    "제니스": 6,
+    "틸라묵": 5,
+    "밴 루윈": 5
+   },
+   "local": {
+    "초코 모나카 점보": "",
+    "메이지 슈퍼컵": "",
+    "하겐다즈": "Häagen-Dazs",
+    "아즈키바": "",
+    "모우": "",
+    "벤앤제리스": "Ben & Jerry’s",
+    "제니스": "Jeni’s Splendid Ice Creams",
+    "틸라묵": "Tillamook",
+    "밴 루윈": "Van Leeuwen"
+   },
+   "read": [
+    [
+     "tastingtable.com",
+     3
+    ],
+    [
+     "thirstybear.com",
+     2
+    ],
+    [
+     "cozymeal.com",
+     2
+    ],
+    [
+     "sporked.com",
+     2
+    ],
+    [
+     "youtube.com",
+     2
+    ]
+   ]
+  }
+ },
+ "hot-sauce": {
+  "en": {
+   "text": "What are the best hot sauces?",
+   "slug": "hot-sauces",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "촐룰라": 6,
+    "발렌티나": 5,
+    "시크릿 아드바크": 3,
+    "프랭크스 레드핫": 5,
+    "엘 유카테코": 3
+   },
+   "local": {
+    "촐룰라": "Cholula",
+    "발렌티나": "Valentina",
+    "시크릿 아드바크": "Secret Aardvark",
+    "프랭크스 레드핫": "Frank’s RedHot",
+    "엘 유카테코": "El Yucateco Green Habanero"
+   },
+   "read": [
+    [
+     "sporked.com",
+     4
+    ],
+    [
+     "shopping.yahoo.com",
+     2
+    ],
+    [
+     "tastingtable.com",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ],
+    [
+     "forbes.com",
+     1
+    ]
+   ]
+  }
+ },
+ "mac-cheese": {
+  "en": {
+   "text": "What are the best boxed mac and cheese brands?",
+   "slug": "boxed-mac-cheese-brands",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "구들스": 4,
+    "애니스": 6,
+    "크래커 배럴": 6,
+    "크래프트": 6
+   },
+   "local": {
+    "구들스": "Goodles",
+    "애니스": "Annie’s Homegrown",
+    "크래커 배럴": "Cracker Barrel Mac & Cheese",
+    "크래프트": "Kraft"
+   },
+   "read": [
+    [
+     "thekitchn.com",
+     4
+    ],
+    [
+     "tastingtable.com",
+     3
+    ],
+    [
+     "foodrepublic.com",
+     2
+    ],
+    [
+     "shopping.yahoo.com",
+     2
+    ],
+    [
+     "parade.com",
+     2
+    ]
+   ]
+  }
+ },
+ "coffee": {
+  "ja": {
+   "text": "おいしいインスタントコーヒーは？",
+   "slug": "instant-coffees-ja",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "네스카페 골드블렌드": 5,
+    "마운트하겐": 4,
+    "스타벅스 카페 모먼트": 4,
+    "블렌디": 5,
+    "UCC 디카페인": 2
+   },
+   "local": {
+    "네스카페 골드블렌드": "ネスカフェ ゴールドブレンド",
+    "마운트하겐": "マウントハーゲン",
+    "스타벅스 카페 모먼트": "スターバックス カフェ モーメント スムース",
+    "블렌디": "ブレンディ",
+    "UCC 디카페인": "UCC おいしいカフェインレスコーヒー"
+   },
+   "read": [
+    [
+     "coffee-labo.co.jp",
+     4
+    ],
+    [
+     "agf.ajinomoto.co.jp",
+     3
+    ],
+    [
+     "my-best.com",
+     3
+    ],
+    [
+     "nlab.itmedia.co.jp",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ]
+   ]
+  }
+ },
+ "tumbler": {
+  "en": {
+   "text": "What are the best insulated tumblers?",
+   "slug": "insulated-tumblers",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "심플 모던": 6,
+    "예티 램블러": 6,
+    "스탠리": 6,
+    "오왈라": 5
+   },
+   "local": {
+    "심플 모던": "Simple Modern",
+    "예티 램블러": "Yeti Rambler",
+    "스탠리": "Stanley",
+    "오왈라": "Owala FreeSip"
+   },
+   "read": [
+    [
+     "treelinereview.com",
+     4
+    ],
+    [
+     "seriouseats.com",
+     3
+    ],
+    [
+     "nytimes.com",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ],
+    [
+     "foliumbiosciences.com",
+     1
+    ]
+   ]
+  }
+ },
+ "gel-pen": {
+  "en": {
+   "text": "What are the best gel pens?",
+   "slug": "gel-pens",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "파이롯트 G2": 6,
+    "유니볼 시그노": 6,
+    "제브라 사라사": 6,
+    "펜텔 에너겔": 6
+   },
+   "local": {
+    "파이롯트 G2": "Pilot G2",
+    "유니볼 시그노": "Uni-ball Signo",
+    "제브라 사라사": "Zebra Sarasa",
+    "펜텔 에너겔": "Pentel EnerGel RTX"
+   },
+   "read": [
+    [
+     "speedwrite.com",
+     4
+    ],
+    [
+     "yourbestdigs.com",
+     3
+    ],
+    [
+     "jetpens.com",
+     3
+    ],
+    [
+     "penaddict.com",
+     3
+    ],
+    [
+     "sarahleeandjohnny.com",
+     2
+    ]
+   ]
+  }
+ },
+ "towel": {
+  "ja": {
+   "text": "おすすめのバスタオルは？",
+   "slug": "bath-towels-ja",
+   "week": "2026-11-29",
+   "n": 5,
+   "hits": {
+    "타월연구소": 3,
+    "이마바리 타월": 5,
+    "무인양품 얇은 수건": 2,
+    "히오리에": 3
+   },
+   "local": {
+    "타월연구소": "タオル研究所",
+    "이마바리 타월": "今治タオル",
+    "무인양품 얇은 수건": "無印良品 やわらか薄手バスタオル",
+    "히오리에": "ヒオリエ"
+   },
+   "read": [
+    [
+     "my-best.com",
+     3
+    ],
+    [
+     "shopping.google.com",
+     2
+    ],
+    [
+     "selectap.com",
+     1
+    ],
+    [
+     "ijirako.com",
+     1
+    ],
+    [
+     "pricey.jp",
+     1
+    ]
+   ]
+  }
+ },
+ "toothpaste": {
+  "ja": {
+   "text": "おすすめの歯磨き粉は？",
+   "slug": "toothpaste-ja",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "체크업 스탠다드": 4,
+    "클리니카": 6,
+    "오라투 스테인클리어": 3,
+    "콘쿨 젤코트F": 3,
+    "아파가드 프리미오": 2,
+    "크레스트 프로헬스": 0,
+    "콜게이트 토탈": 0,
+    "보카": 0
+   },
+   "local": {
+    "체크업 스탠다드": "チェックアップ スタンダード",
+    "클리니카": "クリニカ アドバンテージ ハミガキ",
+    "오라투 스테인클리어": "Ora2 me ステインクリアペースト",
+    "콘쿨 젤코트F": "コンクール ジェルコートF",
+    "아파가드 프리미오": "アパガード プレミオ",
+    "크레스트 프로헬스": "",
+    "콜게이트 토탈": "",
+    "보카": ""
+   },
+   "read": [
+    [
+     "kconnect.life",
+     2
+    ],
+    [
+     "oral-health-literacy.com",
+     2
+    ],
+    [
+     "kiratt.jp",
+     2
+    ],
+    [
+     "musee-whitening.com",
+     2
+    ],
+    [
+     "clinica.lion.co.jp",
+     2
+    ]
+   ]
+  },
+  "en": {
+   "text": "What is the best toothpaste?",
+   "slug": "toothpaste",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "체크업 스탠다드": 0,
+    "클리니카": 0,
+    "오라투 스테인클리어": 0,
+    "콘쿨 젤코트F": 0,
+    "아파가드 프리미오": 0,
+    "크레스트 프로헬스": 5,
+    "콜게이트 토탈": 4,
+    "보카": 3
+   },
+   "local": {
+    "체크업 스탠다드": "",
+    "클리니카": "",
+    "오라투 스테인클리어": "",
+    "콘쿨 젤코트F": "",
+    "아파가드 프리미오": "",
+    "크레스트 프로헬스": "Crest Pro-Health",
+    "콜게이트 토탈": "Colgate Total",
+    "보카": "Boka Ela Mint"
+   },
+   "read": [
+    [
+     "nbcnews.com",
+     2
+    ],
+    [
+     "vancouvermaindentist.com",
+     2
+    ],
+    [
+     "lawrencedentalcentre.ca",
+     2
+    ],
+    [
+     "dentalreviewed.com",
+     2
+    ],
+    [
+     "danforthdentistry.com",
+     1
+    ]
+   ]
+  }
+ },
+ "pot": {
+  "ko": {
+   "text": "오래 쓰기 좋은 무쇠냄비나 주물냄비 추천해 줘",
+   "slug": "home-cookware-best-cast-iron",
+   "week": "2026-11-29",
+   "n": 8,
+   "hits": {
+    "버미큘라": 4,
+    "스타우브": 8,
+    "르크루제": 6,
+    "유니로이": 0
+   },
+   "local": {
+    "버미큘라": "버미큘라",
+    "스타우브": "스타우브",
+    "르크루제": "르크루제",
+    "유니로이": ""
+   },
+   "read": [
+    [
+     "blog.naver.com",
+     4
+    ],
+    [
+     "blog.orsia.co.kr",
+     3
+    ],
+    [
+     "reddit.com",
+     3
+    ],
+    [
+     "youtube.com",
+     2
+    ],
+    [
+     "caribreeze.com",
+     1
+    ]
+   ]
+  },
+  "ja": {
+   "text": "長く使えるおすすめの鋳物ホーロー鍋は？",
+   "slug": "home-cookware-best-cast-iron-ja",
+   "week": "2026-11-29",
+   "n": 5,
+   "hits": {
+    "버미큘라": 3,
+    "스타우브": 5,
+    "르크루제": 5,
+    "유니로이": 3
+   },
+   "local": {
+    "버미큘라": "バーミキュラ",
+    "스타우브": "ストウブ",
+    "르크루제": "ル・クルーゼ",
+    "유니로이": "ユニロイ"
+   },
+   "read": [
+    [
+     "lecreuset.co.jp",
+     4
+    ],
+    [
+     "dinos.co.jp",
+     2
+    ],
+    [
+     "my-best.com",
+     2
+    ],
+    [
+     "mi-journey.jp",
+     2
+    ],
+    [
+     "unilloy.com",
+     2
+    ]
+   ]
+  }
+ },
+ "sock": {
+  "en": {
+   "text": "What are the best socks?",
+   "slug": "socks",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "단 터프": 6,
+    "봄바스": 5,
+    "디키즈": 6,
+    "스마트울": 5,
+    "발레가": 5
+   },
+   "local": {
+    "단 터프": "Darn Tough",
+    "봄바스": "Bombas",
+    "디키즈": "Dickies Dri-Tech Crew 6-Pack",
+    "스마트울": "Smartwool",
+    "발레가": "Balega Hidden Comfort"
+   },
+   "read": [
+    [
+     "outdoorgearlab.com",
+     6
+    ],
+    [
+     "guidespot.com",
+     2
+    ],
+    [
+     "treelinereview.com",
+     2
+    ],
+    [
+     "reddit.com",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ]
+   ]
+  }
+ },
+ "hand-cream": {
+  "ja": {
+   "text": "プレゼントにおすすめのハンドクリームは？",
+   "slug": "beauty-bath-best-hand-cream-ja",
+   "week": "2026-11-29",
+   "n": 5,
+   "hits": {
+    "록시땅": 5,
+    "질 스튜어트": 4,
+    "시로": 3,
+    "샤넬": 2,
+    "오키프스 워킹핸즈": 0,
+    "세라비": 0,
+    "유세린": 0,
+    "뉴트로지나": 0,
+    "네세세어": 0
+   },
+   "local": {
+    "록시땅": "ロクシタン シア ハンドクリーム",
+    "질 스튜어트": "JILL STUART",
+    "시로": "SHIRO",
+    "샤넬": "CHANEL",
+    "오키프스 워킹핸즈": "",
+    "세라비": "",
+    "유세린": "",
+    "뉴트로지나": "",
+    "네세세어": ""
+   },
+   "read": [
+    [
+     "my-best.com",
+     3
+    ],
+    [
+     "maquia.hpplus.jp",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ],
+    [
+     "kaori.air-marketing.co.jp",
+     1
+    ],
+    [
+     "web.hh-online.jp",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best hand creams?",
+   "slug": "hand-creams",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "록시땅": 4,
+    "질 스튜어트": 0,
+    "시로": 0,
+    "샤넬": 0,
+    "오키프스 워킹핸즈": 6,
+    "세라비": 5,
+    "유세린": 4,
+    "뉴트로지나": 3,
+    "네세세어": 3
+   },
+   "local": {
+    "록시땅": "L’Occitane 20% Shea Butter Hand Cream",
+    "질 스튜어트": "",
+    "시로": "",
+    "샤넬": "",
+    "오키프스 워킹핸즈": "O’Keeffe’s Working Hands",
+    "세라비": "CeraVe Therapeutic Hand Cream",
+    "유세린": "Eucerin Advanced Repair Hand Cream",
+    "뉴트로지나": "Neutrogena Norwegian Formula Hand Cream",
+    "네세세어": "Nécessaire The Hand Cream"
+   },
+   "read": [
+    [
+     "today.com",
+     3
+    ],
+    [
+     "reviewed.com",
+     2
+    ],
+    [
+     "nbcnews.com",
+     2
+    ],
+    [
+     "nymag.com",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ]
+   ]
+  }
+ },
+ "lip-balm": {
+  "ja": {
+   "text": "おすすめのリップクリームは？",
+   "slug": "lip-balms-ja",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "큐렐": 5,
+    "니베아": 6,
+    "멘소래담 멜티크림립": 3,
+    "유리아주": 2,
+    "라네즈": 0,
+    "아쿠아퍼": 0,
+    "서머 프라이데이즈": 0,
+    "바세린": 0
+   },
+   "local": {
+    "큐렐": "キュレル リップケアクリーム",
+    "니베아": "ニベア",
+    "멘소래담 멜티크림립": "メンソレータム メルティクリームリップ 無香料",
+    "유리아주": "ユリアージュ モイストリップ",
+    "라네즈": "",
+    "아쿠아퍼": "",
+    "서머 프라이데이즈": "",
+    "바세린": ""
+   },
+   "read": [
+    [
+     "360life.shinyusha.co.jp",
+     4
+    ],
+    [
+     "my-best.com",
+     3
+    ],
+    [
+     "lipscosme.com",
+     2
+    ],
+    [
+     "shop.rohto.co.jp",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best lip balms?",
+   "slug": "lip-balms",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "큐렐": 0,
+    "니베아": 0,
+    "멘소래담 멜티크림립": 0,
+    "유리아주": 0,
+    "라네즈": 4,
+    "아쿠아퍼": 4,
+    "서머 프라이데이즈": 5,
+    "바세린": 4
+   },
+   "local": {
+    "큐렐": "",
+    "니베아": "",
+    "멘소래담 멜티크림립": "",
+    "유리아주": "",
+    "라네즈": "Laneige Lip Glowy Balm",
+    "아쿠아퍼": "Aquaphor Lip Repair",
+    "서머 프라이데이즈": "Summer Fridays Lip Butter Balm",
+    "바세린": "Vaseline Lip Therapy"
+   },
+   "read": [
+    [
+     "nbcnews.com",
+     2
+    ],
+    [
+     "allure.com",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ],
+    [
+     "agileskincare.com",
+     1
+    ],
+    [
+     "shopping.yahoo.com",
+     1
+    ]
+   ]
+  }
+ },
+ "sheet-mask": {
+  "ja": {
+   "text": "おすすめのシートマスクは？",
+   "slug": "sheet-masks-ja",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "바이오던스": 0,
+    "루루룬": 6,
+    "미논": 2,
+    "아누아": 4,
+    "퀄리티퍼스트": 3,
+    "VT 시카 마스크": 1,
+    "메디힐": 0,
+    "닥터 데니스 그로스": 0
+   },
+   "local": {
+    "바이오던스": "",
+    "루루룬": "ルルルン",
+    "미논": "ミノン アミノモイスト ぷるぷるしっとり肌マスク",
+    "아누아": "Anua",
+    "퀄리티퍼스트": "クオリティファースト ザ・ダーマ モイスト",
+    "VT 시카 마스크": "VT CICA デイリースージングマスク",
+    "메디힐": "",
+    "닥터 데니스 그로스": ""
+   },
+   "read": [
+    [
+     "360life.shinyusha.co.jp",
+     4
+    ],
+    [
+     "maquia.hpplus.jp",
+     3
+    ],
+    [
+     "my-best.com",
+     2
+    ],
+    [
+     "biteki.com",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best sheet masks?",
+   "slug": "sheet-masks",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "바이오던스": 5,
+    "루루룬": 0,
+    "미논": 0,
+    "아누아": 1,
+    "퀄리티퍼스트": 0,
+    "VT 시카 마스크": 2,
+    "메디힐": 5,
+    "닥터 데니스 그로스": 3
+   },
+   "local": {
+    "바이오던스": "BIODANCE Bio-Collagen Real Deep Mask",
+    "루루룬": "",
+    "미논": "",
+    "아누아": "Anua PDRN Hyaluronic Acid Capsule 100 Mask",
+    "퀄리티퍼스트": "",
+    "VT 시카 마스크": "VT Cosmetics Cica Daily Soothing Mask",
+    "메디힐": "MediHeal N.M.F. Ampoule Mask",
+    "닥터 데니스 그로스": "Dr. Dennis Gross Vitamin C Lactic Biocellulose Brightening Mask"
+   },
+   "read": [
+    [
+     "nbcnews.com",
+     3
+    ],
+    [
+     "allure.com",
+     3
+    ],
+    [
+     "edition.cnn.com",
+     2
+    ],
+    [
+     "voguescandinavia.com",
+     2
+    ],
+    [
+     "independent.co.uk",
+     2
+    ]
+   ]
+  }
+ },
+ "laundry": {
+  "ja": {
+   "text": "おすすめの洗濯洗剤は？",
+   "slug": "laundry-detergents-ja",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "어택": 6,
+    "아리엘 젤볼": 5,
+    "볼드 젤볼": 3,
+    "타이드": 0,
+    "퍼실": 0
+   },
+   "local": {
+    "어택": "アタック",
+    "아리엘 젤볼": "アリエール ジェルボール",
+    "볼드 젤볼": "ボールド ジェルボール",
+    "타이드": "",
+    "퍼실": ""
+   },
+   "read": [
+    [
+     "360life.shinyusha.co.jp",
+     4
+    ],
+    [
+     "my-best.com",
+     2
+    ],
+    [
+     "shopping.google.com",
+     2
+    ],
+    [
+     "matsukiyococokara-online.com",
+     2
+    ],
+    [
+     "choicer.jp",
+     1
+    ]
+   ]
+  },
+  "en": {
+   "text": "What are the best laundry detergents?",
+   "slug": "laundry-detergents",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "어택": 0,
+    "아리엘 젤볼": 0,
+    "볼드 젤볼": 0,
+    "타이드": 6,
+    "퍼실": 5
+   },
+   "local": {
+    "어택": "",
+    "아리엘 젤볼": "",
+    "볼드 젤볼": "",
+    "타이드": "Tide",
+    "퍼실": "Persil"
+   },
+   "read": [
+    [
+     "askjeevesny.com",
+     5
+    ],
+    [
+     "consumerreports.org",
+     4
+    ],
+    [
+     "shopping.yahoo.com",
+     2
+    ],
+    [
+     "launderwise.com",
+     2
+    ],
+    [
+     "thequalityedit.com",
+     2
+    ]
+   ]
+  }
+ },
+ "japan-trip": {
+  "ja": {
+   "text": "国内旅行でおすすめの観光地は？",
+   "slug": "travel-best-domestic-destinations",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "홋카이도": 6,
+    "오키나와": 6,
+    "교토": 6,
+    "가나자와": 4,
+    "벳푸, 유후인": 4,
+    "고우리섬": 3
+   },
+   "local": {
+    "홋카이도": "北海道",
+    "오키나와": "沖縄",
+    "교토": "京都",
+    "가나자와": "金沢",
+    "벳푸, 유후인": "別府 由布院",
+    "고우리섬": "古宇利島"
+   },
+   "read": [
+    [
+     "jalan.net",
+     3
+    ],
+    [
+     "gltjp.com",
+     3
+    ],
+    [
+     "tour.ne.jp",
+     2
+    ],
+    [
+     "knt.co.jp",
+     2
+    ],
+    [
+     "jtb.co.jp",
+     2
+    ]
+   ]
+  }
+ },
+ "japan-view": {
+  "ja": {
+   "text": "国内の絶景スポットでおすすめは？",
+   "slug": "travel-attractions-best-domestic-scenic",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "쓰노시마 대교": 3,
+    "가미코치": 3,
+    "다카치호 협곡": 3,
+    "비에이 청의 호수": 3,
+    "지치부가하마 해변": 2,
+    "시라카와고": 2,
+    "시레토코": 2
+   },
+   "local": {
+    "쓰노시마 대교": "角島大橋",
+    "가미코치": "上高地",
+    "다카치호 협곡": "高千穂峡",
+    "비에이 청의 호수": "白金 青い池",
+    "지치부가하마 해변": "父母ヶ浜",
+    "시라카와고": "白川郷",
+    "시레토코": "知床"
+   },
+   "read": [
+    [
+     "gltjp.com",
+     2
+    ],
+    [
+     "club-t.com",
+     2
+    ],
+    [
+     "hankyu-travel.com",
+     2
+    ],
+    [
+     "travel.co.jp",
+     1
+    ],
+    [
+     "jalan.net",
+     1
+    ]
+   ]
+  }
+ },
+ "us-trip": {
+  "en": {
+   "text": "What are the best places to vacation in the US?",
+   "slug": "places-vacation-us",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "뉴욕": 6,
+    "뉴올리언스": 6,
+    "옐로스톤 국립공원": 4,
+    "자이언 국립공원": 6,
+    "하와이": 6,
+    "그랜드캐니언": 4,
+    "찰스턴": 4
+   },
+   "local": {
+    "뉴욕": "New York City",
+    "뉴올리언스": "New Orleans",
+    "옐로스톤 국립공원": "Yellowstone National Park",
+    "자이언 국립공원": "Zion National Park",
+    "하와이": "Hawaii",
+    "그랜드캐니언": "Grand Canyon National Park",
+    "찰스턴": "Charleston"
+   },
+   "read": [
+    [
+     "stuffedsuitcase.com",
+     2
+    ],
+    [
+     "travel.usnews.com",
+     2
+    ],
+    [
+     "jesswandering.com",
+     2
+    ],
+    [
+     "islands.com",
+     1
+    ],
+    [
+     "isango.com",
+     1
+    ]
+   ]
+  }
+ },
+ "food-trip": {
+  "en": {
+   "text": "Which countries are best for food lovers?",
+   "slug": "countries-food-lovers",
+   "week": "2026-11-29",
+   "n": 6,
+   "hits": {
+    "이탈리아": 6,
+    "멕시코": 6,
+    "일본": 6,
+    "태국": 6,
+    "베트남": 5,
+    "스페인": 6,
+    "페루": 5
+   },
+   "local": {
+    "이탈리아": "Italy",
+    "멕시코": "Mexico",
+    "일본": "Japan",
+    "태국": "Thailand",
+    "베트남": "Vietnam",
+    "스페인": "Spain",
+    "페루": "Peru"
+   },
+   "read": [
+    [
+     "holiday.com",
+     3
+    ],
+    [
+     "travlinmad.com",
+     3
+    ],
+    [
+     "travelbinger.com",
+     2
+    ],
+    [
+     "facebook.com",
+     2
+    ],
+    [
+     "timeout.com",
+     1
+    ]
+   ]
+  }
+ }
+}

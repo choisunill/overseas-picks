@@ -1,0 +1,19 @@
+{
+  "name": "overseas-picks",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "ready": "node --env-file=../api_key.env scripts/fetch.mjs && npm run -s update",
+    "update": "node scripts/count.mjs && node scripts/build.mjs && npm test",
+    "fetch": "node scripts/fetch.mjs",
+    "count": "node scripts/count.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "node scripts/serve.mjs",
+    "harvest": "node --env-file=../api_key.env scripts/harvest.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}

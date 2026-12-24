@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.env
+.env*
+# Answers and question lists from the API stay on this computer. Only the small counts are published.
+data/*
+!data/counts.json
+!data/status.json
+# Finds new questions; needs the full question list, which is not published.
+scripts/harvest.mjs
+src/korea.js

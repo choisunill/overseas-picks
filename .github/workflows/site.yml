@@ -1,0 +1,31 @@
+# Publishes the site, and rebuilds it when GenRank.com has measured a new month in Japan and North America.
+name: site
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: "40 1 * * 1" }] # Mon 10:40 KST; answers already saved are not requested again
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: site }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm test
+      - uses: actions/cache@v4 # saved answers, so only a new month is requested
+        with: { path: data/raw, key: "raw-${{ github.run_id }}", restore-keys: raw- }
+      - name: Read the new month
+        if: github.event_name != 'push' # a code push spends no API quota
+        env: { GENRANK_API_KEY: "${{ secrets.GENRANK_API_KEY }}" }
+        run: if [ -n "$GENRANK_API_KEY" ]; then npm run fetch && npm run count || echo "kept the last good month"; else echo "no key, using data/counts.json"; fi
+      - id: pages
+        uses: actions/configure-pages@v5
+      - run: npm run build
+        env: { SITE_URL: "${{ vars.SITE_URL || steps.pages.outputs.base_url }}" }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - id: deploy
+        uses: actions/deploy-pages@v4
